@@ -40,3 +40,9 @@ build/
 
 # Pipfiles
 Pipfile.lock
+
+
+# Proxy lists — don't commit real proxies!
+proxies.txt
+proxies.list
+*.proxies
