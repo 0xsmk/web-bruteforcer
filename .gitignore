@@ -1,9 +1,42 @@
-# Python cache
+# Byte-compiled / optimized / DLL files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# Logs
+# Virtual environment
+venv/
+env/
+.env
+.venv/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific - don't commit wordlists and results
+wordlists/
+results/
+valid.txt
+output.txt
 *.log
 
-# Output files
-*.txt
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Pipfiles
+Pipfile.lock
